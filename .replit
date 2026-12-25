@@ -1,0 +1,10 @@
+modules = ["nodejs-22"]
+run = "npm start"
+entrypoint = "server/index.js"
+
+[nix]
+channel = "stable-24_11"
+
+[[ports]]
+localPort = 3000
+externalPort = 80

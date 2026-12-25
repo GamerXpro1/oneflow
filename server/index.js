@@ -7,7 +7,7 @@ import { DATA_DIR } from './core/db.js';
 import { aiStatus } from './services/assistant.js';
 
 const PORT = Number(process.env.PORT) > 0 ? Number(process.env.PORT) : 3000;
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || (process.env.PORT ? '0.0.0.0' : '127.0.0.1');
 
 const server = http.createServer(createServer(buildRouter()));
 
