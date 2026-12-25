@@ -1,0 +1,18 @@
+{
+  "name": "oneflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "1Flow — Your Business. Under Control. Business management SaaS for retail shops and growing merchants.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test",
+    "backup": "node scripts/backup.mjs",
+    "share": "node scripts/share.mjs"
+  }
+}

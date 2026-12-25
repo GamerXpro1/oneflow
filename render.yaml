@@ -1,0 +1,37 @@
+# Render.com blueprint for 1Flow.
+# Deploy: push this repository to GitHub, then in Render choose "New > Blueprint".
+services:
+  - type: web
+    name: oneflow
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 3000
+      - key: DATA_DIR
+        value: /data
+      # Public HTTPS URL of this service, e.g. https://oneflow.onrender.com
+      - key: APP_URL
+        sync: false
+      # Comma-separated emails that become platform administrators at registration
+      - key: ADMIN_EMAILS
+        sync: false
+      # Leave empty for manual invoice confirmation
+      - key: PAYSTACK_SECRET_KEY
+        sync: false
+      - key: AI_PROVIDER
+        value: none
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_MODEL
+        sync: false
+    disk:
+      name: oneflow-data
+      mountPath: /data
+      sizeGB: 1
