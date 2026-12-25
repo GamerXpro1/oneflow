@@ -23,7 +23,7 @@ npm run share
 
 The command opens an SSH tunnel through localhost.run (free, no account) and prints a `https://….lhr.life` link. It needs the OpenSSH client (`ssh`).
 
-Limits: the link stops when the terminal or the PC stops, the address changes on each start, and it goes through a third-party relay. Use it only to show the demo, never for real customer data. It is not a replacement for Option A, B or C.
+Limits: the link stops when the terminal or the PC stops, the address changes on each start, the free relay is often slow or throttled, and traffic goes through a third party. Use it only for a quick check, never for real customer data. It is not a replacement for Option A, B or C.
 
 ## Option A — Docker
 
